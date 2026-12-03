@@ -164,13 +164,10 @@ function App() {
               </div>
             </div>
             <div className="mx-auto w-full max-w-[300px] rounded-[18px] border border-[#f0d3da] bg-[#fffafa] p-4 shadow-[0_15px_30px_rgba(108,39,63,0.1)]">
-<div className="flex flex-col items-center justify-center rounded-[13px] border border-dashed border-[#e58ba1] bg-[#fff5f7] p-3">
-  <img
-    src={qrImage}
-    alt="Código QR para subir fotos al álbum"
-    className="h-44 w-44 rounded-[10px] bg-white p-1.5 object-contain"
-  />
-</div>
+              <div className="flex h-[190px] flex-col items-center justify-center rounded-[13px] border border-dashed border-[#e58ba1] bg-[#fff5f7] text-center">
+                <QrCode className="text-[#b72b50]" size={30} strokeWidth={1.5} />
+                <p className="mt-4 font-serif text-[16px] font-bold text-[#6b2942]">Tu código QR aquí</p>
+                <p className="mt-2 max-w-[160px] text-[9px] leading-[1.5] text-[#98727e]">Espacio reservado para añadir tu sorpresa especial</p>
               </div>
               <p className="pt-4 text-center font-serif text-[12px] font-bold italic text-[#b72b50]">Un pequeño detalle, con todo mi amor ♡</p>
             </div>
