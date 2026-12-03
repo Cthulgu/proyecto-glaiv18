@@ -78,7 +78,7 @@ function App() {
                 <em className="font-normal text-[#b72b50]">Glaimar.</em>
               </h1>
               <p className="mt-7 max-w-[430px] text-[13px] leading-[1.8] text-[#755863] md:mt-8">
-                Hoy el mundo tiene una razón más para sonreír: es tu día. Esta pequeña página es para recordarte lo especial que eres y cuánto me alegra compartir la vida contigo.
+                Hoy el mundo tiene una razón más para sonreír: es tu día. Esta página es para recordarte lo especial que eres para nosotros mi cucarron y cuánto me alegra compartir la vida contigo.
               </p>
               <div className="mt-7 flex flex-wrap items-center gap-4 md:mt-8">
                 <button
@@ -140,7 +140,7 @@ function App() {
           </div>
           <div className="max-w-[480px]">
             <p className="text-[9px] font-bold uppercase tracking-[0.25em] text-[#bd3b5d]">Solo para ti ♡</p>
-            <h2 className="mt-4 font-serif text-[40px] font-bold leading-[0.98] tracking-[-0.05em] text-[#68243f] md:text-[50px]">Una pequeña carta para una gran persona.</h2>
+            <h2 className="mt-4 font-serif text-[40px] font-bold leading-[0.98] tracking-[-0.05em] text-[#68243f] md:text-[50px]">Una carta para una gran persona.</h2>
             <p className="mt-5 max-w-[440px] text-[12px] leading-[1.8] text-[#856471]">Hay cosas que merecen decirse sin esperar a una ocasión especial. Pero hoy, que es tu cumpleaños, quiero decirte una de ellas...</p>
             <button
               className="mt-7 rounded-full bg-[#b72b50] px-5 py-3 text-[10px] font-bold text-white shadow-[0_10px_20px_rgba(183,43,80,0.18)] transition-all hover:-translate-y-1 hover:bg-[#982441]"
@@ -155,9 +155,9 @@ function App() {
           <div className="mx-auto grid max-w-[1000px] items-center gap-12 md:grid-cols-[1.1fr_0.9fr] md:gap-20">
             <div>
               <p className="text-[9px] font-bold uppercase tracking-[0.25em] text-[#bd3b5d]">Un detalle más para ti ♡</p>
-              <h2 className="mt-4 max-w-[490px] font-serif text-[40px] font-bold leading-[0.98] tracking-[-0.05em] text-[#68243f] md:text-[50px]">Todavía queda una sorpresa, Glaimar.</h2>
+              <h2 className="mt-4 max-w-[490px] font-serif text-[40px] font-bold leading-[0.98] tracking-[-0.05em] text-[#68243f] md:text-[50px]">Todavía queda una sorpresa, mi vida.</h2>
               <p className="mt-5 max-w-[500px] text-[12px] leading-[1.8] text-[#856471]">Ojalá puedas verme con mis ojos por un instante: descubrirías la luz que llevas dentro, la ternura que regalas sin darte cuenta y lo bonito que haces cada día simplemente por estar en él.</p>
-              <p className="mt-4 max-w-[500px] text-[12px] leading-[1.8] text-[#856471]">Este pequeño rincón guarda un lugar para algo especial, pensado solo para ti. Porque celebrar tu vida siempre merece un detalle más. Feliz cumpleaños, mi amor. ♡</p>
+              <p className="mt-4 max-w-[500px] text-[12px] leading-[1.8] text-[#856471]">Este pequeño rincón guarda un lugar para algo especial, pensado solo para ti. Porque celebrar tu vida siempre merece un detalle más. Feliz cumpleaños, mi cielito. ♡</p>
               <div className="mt-7 h-[92px] max-w-[370px] overflow-hidden rounded-2xl bg-[#fae9ec] shadow-[0_14px_25px_rgba(108,39,63,0.08)]">
                 <img className="h-full w-full object-cover object-center" src={giftImage} alt="Regalo envuelto para la sorpresa de Glaimar" />
               </div>
@@ -189,9 +189,9 @@ function App() {
             <div className="mt-7 space-y-4 text-[13px] leading-[1.9] text-[#856471]">
               <p>Hoy quiero recordarte lo increíble que eres y lo bonito que se siente compartir momentos contigo. Tienes una manera muy tuya de hacer que todo se sienta un poquito más especial.</p>
               <p>Que este nuevo año te traiga calma para disfrutar lo que ya tienes, valentía para ir por lo que sueñas y muchas razones para sonreír sin darte cuenta.</p>
-              <p>Gracias por ser tú. Te quiero muchísimo.</p>
+              <p>Gracias por ser tú. Te amo muchísimo.</p>
             </div>
-            <div className="mt-8 flex items-center gap-2 font-serif text-[16px] font-bold italic text-[#b72b50]">Con todo mi amor <Heart size={15} fill="currentColor" /></div>
+            <div className="mt-8 flex items-center gap-2 font-serif text-[16px] font-bold italic text-[#b72b50]">Con todo mi amor para ti mi vida.<Heart size={15} fill="currentColor" /></div>
           </div>
         </div>
       )}
