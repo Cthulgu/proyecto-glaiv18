@@ -187,8 +187,8 @@ function App() {
             <p className="text-[9px] font-bold uppercase tracking-[0.25em] text-[#bd3b5d]">Una carta para ti</p>
             <h2 className="mt-4 font-serif text-[40px] font-bold leading-none tracking-[-0.05em] text-[#68243f]">Querida Glaimar,</h2>
             <div className="mt-7 space-y-4 text-[13px] leading-[1.9] text-[#856471]">
-              <p>Hoy quiero recordarte lo increíble que eres y lo bonito que se siente compartir momentos contigo. Tienes una manera muy tuya de hacer que todo se sienta un poquito más especial.</p>
-              <p>Que este nuevo año te traiga calma para disfrutar lo que ya tienes, valentía para ir por lo que sueñas y muchas razones para sonreír sin darte cuenta.</p>
+              <p>Hoy, en tu comienzo a la mayoria de edad quiero recordarte lo increíble que eres y lo bonito que se siente compartir momentos contigo. Tienes una manera muy tuya de hacer que todo se sienta un poquito más especial.</p>
+              <p>Que esta etapa de adultez te traiga calma para disfrutar lo que ya tienes, valentía para ir por lo que sueñas y muchas razones para sonreír sin darte cuenta.</p>
               <p>Gracias por ser tú. Te amo muchísimo.</p>
             </div>
             <div className="mt-8 flex items-center gap-2 font-serif text-[16px] font-bold italic text-[#b72b50]">Con todo mi amor para ti mi vida.<Heart size={15} fill="currentColor" /></div>
