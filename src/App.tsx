@@ -9,6 +9,7 @@ import {
   X,
 } from 'lucide-react';
 
+import qrImage from './fotos/qr.png';
 import roseImage from './fotos/img1.jpeg';
 import cakeImage from './fotos/img2.jpeg';
 import giftImage from './fotos/img3.jpeg';
