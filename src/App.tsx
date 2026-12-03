@@ -171,16 +171,12 @@ function App() {
           className="h-44 w-44 rounded-[10px] bg-white p-1.5 object-contain"
         />
       </div>
-      <p className="pt-4 text-center font-serif text-[12px] font-bold italic text-[#b72b50]">
 <p className="pt-4 text-center font-serif text-[12px] font-bold italic text-[#b72b50]">
         Un pequeño detalle, con todo mi amor ♡
       </p>
     </div>
   </div>
 </section>
-            </div>
-          </div>
-        </section>
       </main>
 
       <footer className="bg-[#fffaf7] px-6 py-6 text-center text-[9px] text-[#a6828c]">
